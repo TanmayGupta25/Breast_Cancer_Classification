@@ -1,0 +1,13 @@
+{
+    "Project Name": "Breast Cancer Classification",
+    "Dataset Name": "Cancer Classification Dataset",
+    "Problem Type": "Classification",
+    "Target Column": "benign_0__mal_1",
+    "Best Model": "Logistic Regression",
+    "Accuracy": 0.9824561403508771,
+    "Precision": 0.9861111111111112,
+    "Recall": 0.9861111111111112,
+    "F1 Score": 0.9861111111111112,
+    "ROC-AUC": 0.9953703703703703,
+    "Date Created": "2026-07-06 08:25:29"
+}
